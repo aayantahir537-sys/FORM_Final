@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Just For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <div class="box">
+    <h1>Hi❤️</h1>
+    <p>
+      I made this little space just for you.  
+      Please answer honestly… it means a lot to me 💕
+    </p>
+    <button onclick="nextPage(1)">Next 💖</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <div class="box">
+    <h1>Just Few Questions 💌</h1>
+
+    <!-- ✏️ QUESTIONS ARE HERE -->
+    <p>Does your parents know me and do they know about us?</p>
+    <input type="text" id="name" placeholder="Answer here ">
+    <p>What do you feel about me??..</p>
+    <input type="text" id="feel" placeholder="..">
+    <p>Do you love me?? i just want to know.. ❤️</p>
+    <textarea id="msg" placeholder="This question is floating in my head since a month"></textarea>
+    <p>If there is anything..</p>
+    <textarea id="deep" placeholder="What does your heart want me to know, that you haven’t said yet?"></textarea>
+
+    <button onclick="nextPage(2)">Next 💞</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <div class="box">
+    <h1>One Last Thing 💖</h1>
+    <p>
+      I don’t know why, but sometimes I feel like I might have hurt you or made you sad, and that thought scares me. I know I’m not a perfect person, I have flaws and I make mistakes. But you are the first person who ever loved me in such a beautiful and sincere way. <br> I never want to lose you or see you drift away from me. If any of my actions or words hurt your heart, I am truly sorry. Please know that you mean so much to me, more than I can ever explain.
+<br>Thank you for answering.  
+      Click submit and your words will reach my heart ❤️
+    </p>
+     
+
+    <form action="https://formspree.io/f/xzdddepn" method="POST">
+      <input type="hidden" name="name" id="f_name">
+      <input type="hidden" name="feeling" id="f_feel">
+      <input type="hidden" name="message" id="f_msg">
+      <input type="hidden" name="Deep" id="f_deep">
+      <button type="submit">Submit 💘</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
